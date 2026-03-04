@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Iphone Store</title>
+<style>
+    .header {
+  display: flex;
+  align-items: center; 
+  padding: 10px 20px;
+  background-color: gray;
+  margin-bottom: 50px;
+}
+
+.srch {
+  margin-right: 100px;    
+}
+
+.bttns a {
+  margin-right: 70px;    
+  text-decoration: none;
+  color: black;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: larger;
+}
+
+.orta{
+    display: grid;
+  grid-template-columns: repeat(3, 300px); 
+  justify-content: center;                
+  gap: 20px;
+  margin: 0 auto;;
+}
+
+.product img {
+width: 100%;  
+height: 250px;
+object-fit: contain; 
+margin-top: 50px;
+}
+
+.product {
+  border: 2px solid black; 
+  width: 300px;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  padding-bottom: 15px;   
+  text-align: center;
+}
+
+.card {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: blue;
+  color: aliceblue;
+  width: fit-content; 
+  margin-top: 10px;       
+}
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  color: white;
+  text-align: center;
+}
+</style>
+</head>
+
+    <body>
+        <nav class="header">
+        <div class="srch">
+        <input type="text" placeholder="Search">
+        <button>Search</button>
+        </div>
+
+    <div class="bttns">
+        <a href="#">Home</a>
+        <a href="#">Link</a>
+        <a href="#">Dropdown</a>
+    </div>
+</nav>
+
+        <div class="orta">
+
+            <div class="product"> 
+            <img src="iphone13.jpg" alt="Iphone 13">
+            <h1>Iphone 13</h1>
+            <p>Price: 599.99$</p>
+            <p>This is Iphone 13. The iPhone 13 is built with a strong focus on quality, performance and ease of use. It features a bright and durable 6.1-inch display, a fast and efficient A15 Bionic chip, and a dual rear camera system that delivers excellent photo quality.</p>
+            <button class="card">Add to cart</button>
+             </div> 
+
+            <div class="product">
+            <img src="iphone15.jpg" alt="Iphone 15">
+            <h1>Iphone 15</h1>
+            <p>Price: 799.99$</p>
+            <p>This is Iphone 15. iPhone 15 features a durable color-infused glass and aluminum design. It's splash, water, and dust resistant. The Ceramic Shield front is tougher than any smartphone glass. And the 6.1" Super Retina XDR display is up to 2x brighter in the sun compared to iPhone 14.</p>
+            <button class="card">Add to cart</button>
+            </div>
+
+            <div class="product">
+            <img src="iphone17.jpg" alt="Iphone 17">
+            <h1>Iphone 17</h1>
+            <p>Price: 999.99$</p>
+            <p>This is Iphone 17. Brighter display, now with ProMotion up to 120Hz. Durable Ceramic Shield 2 front with 3x better scratch resistance. New Center Stage front camera. Flexible ways to frame your shot.</p>
+            <button class="card">Add to cart</button>
+            </div>
+
+            <div class="product"> 
+            <img src="iphone13.jpg" alt="Iphone 13">
+            <h1>Iphone 13</h1>
+            <p>Price: 599.99$</p>
+            <p>This is Iphone 13. The iPhone 13 is built with a strong focus on quality, performance and ease of use. It features a bright and durable 6.1-inch display, a fast and efficient A15 Bionic chip, and a dual rear camera system that delivers excellent photo quality.</p>
+            <button class="card">Add to cart</button>
+             </div> 
+
+            <div class="product">
+            <img src="iphone15.jpg" alt="Iphone 15">
+            <h1>Iphone 15</h1>
+            <p>Price: 799.99$</p>
+            <p>This is Iphone 15. iPhone 15 features a durable color-infused glass and aluminum design. It's splash, water, and dust resistant. The Ceramic Shield front is tougher than any smartphone glass. And the 6.1" Super Retina XDR display is up to 2x brighter in the sun compared to iPhone 14.</p>
+            <button class="card">Add to cart</button>
+            </div>
+
+            <div class="product">
+            <img src="iphone17.jpg" alt="Iphone 17">
+            <h1>Iphone 17</h1>
+            <p>Price: 999.99$</p>
+            <p>This is Iphone 17. Brighter display, now with ProMotion up to 120Hz. Durable Ceramic Shield 2 front with 3x better scratch resistance. New Center Stage front camera. Flexible ways to frame your shot.</p>
+            <button class="card">Add to cart</button>
+            </div>
+
+
+<div class="footer">
+&copy Apple Store. 2013, California
+</div>            
+    
+    </body>
+</html>
